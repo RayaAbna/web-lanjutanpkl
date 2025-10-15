@@ -18,7 +18,7 @@
             <ul class="nav-left">
                 <li><a href="{{ route('beranda') }}">Beranda</a></li>
                 <li><a href="{{ route('tentang') }}">Tentang Kami</a></li>
-                <li><a href="{{ route('program') }}">Program</a></li>
+                <li><a href="{{ route('jurusan') }}">Jurusan</a></li>
             </ul>
 
             <div class="nav-logo">
@@ -28,7 +28,7 @@
             </div>
 
             <ul class="nav-right">
-                <li><a href="{{ route('alumni') }}">Alumni</a></li>
+                <li><a href="{{ route('prestasi') }}">Prestasi  </a></li>
                 <li><a href="{{ route('hubungi') }}">Hubungi Kami</a></li>
             </ul>
         </nav>

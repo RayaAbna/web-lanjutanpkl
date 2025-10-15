@@ -10,13 +10,13 @@ Route::get('/tentang', function () {
     return view('tentang');
 })->name('tentang');
 
-Route::get('/program', function () {
-    return view('program');
-})->name('program');
+Route::get('/jurusan', function () {
+    return view('jurusan');
+})->name('jurusan');
 
-Route::get('/alumni', function () {
-    return view('alumni');
-})->name('alumni');
+Route::get('/prestasi', function () {
+    return view('prestasi');
+})->name('prestasi');
 
 Route::get('/hubungi', function () {
     return view('hubungi');
